@@ -1005,68 +1005,6 @@
       font-size: 12px;
     }
 
-    /* Video Reels */
-    .reel-card {
-      background: var(--forest-menu-bg);
-      color: #FFFFFF;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      border: 1px solid rgba(194, 155, 64, 0.25);
-      box-shadow: var(--shadow-soft);
-    }
-
-    .reel-poster {
-      position: relative;
-      aspect-ratio: 9 / 12;
-      background: #0c0b0a;
-      cursor: pointer;
-      overflow: hidden;
-    }
-
-    .reel-poster img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.88;
-      transition: transform 0.35s ease;
-    }
-
-    .reel-poster:hover img {
-      transform: scale(1.04);
-    }
-
-    .play-circle {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: rgba(194, 155, 64, 0.92);
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
-    }
-
-    .reel-info {
-      padding: 16px;
-    }
-
-    .reel-info h3 {
-      font-size: 20px;
-      color: #FFFFFF;
-      margin-bottom: 4px;
-    }
-
-    .reel-info p {
-      font-size: 12.5px;
-      color: #D6D3D1;
-    }
-
     /* Before & After */
     .ba-card {
       background: var(--bg-card);
@@ -1732,18 +1670,6 @@
     </div>
   </section>
 
-  <!-- Video Reels Section (Dummy videos/posters removed; populated via Admin Panel) -->
-  <section class="page-section alt-bg" id="reels">
-    <div class="container">
-      <div class="section-header">
-        <div class="eyebrow">CLINIC REELS &amp; WALKTHROUGHS</div>
-        <h2>Inside Gomti Nagar Healthcare Clinic</h2>
-        <p>Videos and posters added from your Admin Panel will appear here.</p>
-      </div>
-      <div class="grid-4" id="reelsGrid"></div>
-    </div>
-  </section>
-
   <!-- Before & After Section -->
   <section class="page-section" id="results">
     <div class="container">
@@ -2149,7 +2075,6 @@
           desc: 'Microneedling radiofrequency targets post-acne pitting, enlarged pores, and uneven texture with controlled recovery.'
         }
       ],
-      reels: [],
       beforeAfter: [
         {
           id: 'ba-1',
@@ -2330,7 +2255,6 @@
           }
         },
         treatments: parsed.treatments ? toArray(parsed.treatments) : DEFAULT_CMS_DATA.treatments,
-        reels: parsed.reels ? toArray(parsed.reels) : [],
         beforeAfter: parsed.beforeAfter ? toArray(parsed.beforeAfter) : DEFAULT_CMS_DATA.beforeAfter,
         bridalPackages: parsed.bridalPackages ? toArray(parsed.bridalPackages) : DEFAULT_CMS_DATA.bridalPackages,
         doctors: parsed.doctors ? toArray(parsed.doctors) : DEFAULT_CMS_DATA.doctors,
@@ -2590,57 +2514,6 @@
           </div>
         </div>
       `).join('');
-    }
-
-    function renderReels() {
-      const grid = document.getElementById('reelsGrid');
-      const reels = (liveDB.reels || []).filter(r => r.visible !== false);
-
-      if (!reels.length) {
-        grid.innerHTML = `<div class="card" style="grid-column:1/-1; padding:32px; text-align:center;">
-          <p style="color:var(--text-secondary);">No videos or posters added yet. Add them from your Admin Panel.</p>
-        </div>`;
-        return;
-      }
-
-      grid.innerHTML = reels.map(r => `
-        <div class="reel-card">
-          <div class="reel-poster" onclick="openReelModal('${escapeHtml(r.id)}')">
-            ${r.thumbnail ? `<img src="${escapeHtml(r.thumbnail)}" alt="${escapeHtml(r.title || 'Clinic Reel')}" />` : ''}
-            <div class="play-circle">&#9654;</div>
-          </div>
-          <div class="reel-info">
-            ${r.title ? `<h3>${escapeHtml(r.title)}</h3>` : ''}
-            ${r.caption ? `<p>${escapeHtml(r.caption)}</p>` : ''}
-          </div>
-        </div>
-      `).join('');
-    }
-
-    function openReelModal(reelId) {
-      const reel = (liveDB.reels || []).find(r => r.id === reelId);
-      if (!reel) return;
-
-      document.getElementById('videoModalTitle').textContent = reel.title || 'Clinic Video';
-      document.getElementById('videoModalCaption').textContent = reel.caption || '';
-
-      const mediaBox = document.getElementById('videoModalMedia');
-      const url = (reel.videoUrl || '').trim();
-
-      if (!url) {
-        mediaBox.innerHTML = reel.thumbnail
-          ? `<img src="${escapeHtml(reel.thumbnail)}" style="width:100%; height:100%; object-fit:cover;" alt="${escapeHtml(reel.title || 'Poster')}" />`
-          : '';
-      } else if (url.includes('youtube.com/watch') || url.includes('youtu.be/')) {
-        let vidId = '';
-        if (url.includes('youtu.be/')) vidId = url.split('youtu.be/')[1].split(/[?&]/)[0];
-        else vidId = new URL(url).searchParams.get('v') || '';
-        mediaBox.innerHTML = `<iframe src="https://www.youtube.com/embed/${escapeHtml(vidId)}?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
-      } else {
-        mediaBox.innerHTML = `<video src="${escapeHtml(url)}" ${reel.thumbnail ? `poster="${escapeHtml(reel.thumbnail)}"` : ''} controls autoplay playsinline></video>`;
-      }
-
-      document.getElementById('videoModalBackdrop').classList.add('open');
     }
 
     function closeVideoModal() {
@@ -3051,7 +2924,6 @@
       applyThemeAndBranding(liveDB);
       populateBookingDropdown();
       renderTreatments();
-      renderReels();
       renderBeforeAfter();
       renderBridalPackages();
       renderDoctors();
