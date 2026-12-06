@@ -3,25 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Amber Cosmetology | Luxury Dermatology, Skin &amp; Hair Clinic</title>
+  <title>AMBER COSMETOLOGY, LUCKNOW | Skin • Hair • Aesthetic Medicine</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-primary: #FAF7F2;
-      --bg-secondary: #F2ECE2;
+      --bg-primary: #F7F4EC;
+      --bg-secondary: #EFEAE0;
       --bg-card: #FFFFFF;
-      --text-primary: #1C1917;
-      --text-secondary: #57534E;
-      --text-muted: #78716C;
+      --text-primary: #1A2E1A;
+      --text-secondary: #4B554E;
+      --text-muted: #6E7670;
       --accent-gold: #B68D40;
       --accent-gold-light: #D4B475;
       --brand-dark: #141210;
-      --border-light: rgba(28, 25, 23, 0.09);
-      --border-gold: rgba(182, 141, 64, 0.35);
+      --forest-green: #1B4323;
+      --border-light: rgba(26, 46, 26, 0.11);
+      --border-gold: rgba(182, 141, 64, 0.38);
       --shadow-soft: 0 10px 30px rgba(20, 18, 16, 0.06);
-      --shadow-luxury: 0 24px 60px rgba(20, 18, 16, 0.12);
+      --shadow-luxury: 0 24px 60px rgba(20, 18, 16, 0.14);
       --radius-sm: 8px;
       --radius-md: 16px;
       --radius-lg: 24px;
@@ -76,20 +77,20 @@
       padding: 0 24px;
     }
 
-    /* Announcement Bar */
+    /* Top Announcement Bar */
     .top-bar {
       background: var(--brand-dark);
       color: #F5EFE6;
-      font-size: 12.5px;
-      padding: 9px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 16px;
       text-align: center;
-      letter-spacing: 0.03em;
-      border-bottom: 1px solid rgba(182, 141, 64, 0.25);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
     }
 
     .top-bar span.gold {
       color: var(--accent-gold-light);
-      font-weight: 600;
     }
 
     /* Navbar */
@@ -97,7 +98,7 @@
       position: sticky;
       top: 0;
       z-index: 900;
-      background: rgba(250, 247, 242, 0.92);
+      background: rgba(247, 244, 236, 0.94);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-light);
       transition: box-shadow 0.25s ease;
@@ -111,41 +112,45 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 76px;
-      gap: 16px;
+      min-height: 76px;
+      padding: 8px 0;
+      gap: 14px;
     }
 
     .brand-logo {
       display: flex;
       flex-direction: column;
-      line-height: 1.05;
+      line-height: 1.08;
     }
 
     .brand-logo .name {
       font-family: var(--font-serif);
-      font-size: 27px;
+      font-size: 28px;
       font-weight: 700;
-      color: var(--text-primary);
-      letter-spacing: 0.04em;
+      background: linear-gradient(90deg, var(--accent-gold), var(--text-primary), var(--accent-gold));
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: 0.14em;
     }
 
     .brand-logo .sub {
       font-size: 10px;
       text-transform: uppercase;
-      letter-spacing: 0.24em;
-      color: var(--accent-gold);
-      font-weight: 600;
+      letter-spacing: 0.22em;
+      color: var(--text-secondary);
+      font-weight: 700;
+      margin-top: 2px;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 20px;
       list-style: none;
     }
 
     .nav-links a {
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 500;
       color: var(--text-secondary);
       transition: color 0.2s ease;
@@ -159,7 +164,8 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
     .btn {
@@ -167,9 +173,9 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 11px 20px;
+      padding: 10px 18px;
       border-radius: var(--radius-pill);
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       border: 1px solid transparent;
@@ -199,7 +205,7 @@
     }
 
     .btn-outline {
-      background: transparent;
+      background: rgba(255, 255, 255, 0.72);
       border-color: var(--border-gold);
       color: var(--text-primary);
     }
@@ -216,17 +222,103 @@
 
     .mobile-toggle {
       display: none;
-      background: none;
+      background: #FFFFFF;
       border: 1px solid var(--border-light);
       border-radius: var(--radius-sm);
-      padding: 8px 11px;
+      padding: 7px 11px;
       font-size: 18px;
       cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    /* Official Amber Clinic Identity Banner */
+    .clinic-identity-banner {
+      background: var(--bg-primary);
+      border-bottom: 1px solid var(--border-light);
+      padding: 36px 0 28px;
+      text-align: center;
+    }
+
+    .amber-display-title {
+      font-family: var(--font-serif);
+      font-size: clamp(46px, 8vw, 82px);
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: 0.14em;
+      line-height: 1.02;
+      text-transform: uppercase;
+    }
+
+    .amber-city-sub {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-top: 8px;
+      margin-bottom: 18px;
+    }
+
+    .amber-meta-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .amber-doctor-line {
+      margin-top: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--text-primary);
+    }
+
+    .clinic-showcase-wrap {
+      margin-top: 26px;
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow-luxury);
+      background: #D9D6D0;
+      max-height: 460px;
+    }
+
+    .clinic-showcase-wrap img,
+    .clinic-showcase-wrap video {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+    }
+
+    .media-pause-btn {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 42px;
+      height: 42px;
+      border-radius: 6px;
+      background: rgba(90, 90, 88, 0.72);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(6px);
+      z-index: 5;
     }
 
     /* Hero */
     .hero {
-      padding: 56px 0 68px;
+      padding: 54px 0 66px;
       background: radial-gradient(circle at 85% 20%, rgba(182, 141, 64, 0.12), transparent 55%),
                   linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
       border-bottom: 1px solid var(--border-light);
@@ -252,7 +344,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(40px, 5.2vw, 64px);
+      font-size: clamp(40px, 5.2vw, 62px);
       line-height: 1.06;
       color: var(--text-primary);
       margin-bottom: 18px;
@@ -289,7 +381,7 @@
 
     .stat-box .num {
       font-family: var(--font-serif);
-      font-size: 30px;
+      font-size: 32px;
       font-weight: 700;
       color: var(--text-primary);
       line-height: 1.1;
@@ -308,7 +400,7 @@
       box-shadow: var(--shadow-luxury);
       border: 1px solid var(--border-gold);
       background: var(--brand-dark);
-      aspect-ratio: 4 / 4.6;
+      aspect-ratio: 4 / 4.5;
     }
 
     .hero-media img {
@@ -322,7 +414,7 @@
       left: 18px;
       right: 18px;
       bottom: 18px;
-      background: rgba(20, 18, 16, 0.86);
+      background: rgba(20, 18, 16, 0.88);
       backdrop-filter: blur(12px);
       color: #FFFFFF;
       padding: 16px 18px;
@@ -810,11 +902,34 @@
       border-color: var(--accent-gold);
     }
 
+    /* Floating WhatsApp Button */
+    .floating-wa-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 54px;
+      height: 54px;
+      border-radius: 10px;
+      background: var(--forest-green);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 28px rgba(27, 67, 35, 0.35);
+      z-index: 1050;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: transform 0.2s ease;
+    }
+
+    .floating-wa-btn:hover {
+      transform: translateY(-2px);
+    }
+
     /* Footer */
     footer {
       background: var(--brand-dark);
       color: #D6D3D1;
-      padding: 54px 0 28px;
+      padding: 54px 0 36px;
       font-size: 13.5px;
     }
 
@@ -895,6 +1010,7 @@
       gap: 8px;
       border-bottom: 1px solid var(--border-light);
       padding-bottom: 10px;
+      flex-wrap: wrap;
     }
 
     .appt-item {
@@ -967,8 +1083,8 @@
     /* Toast */
     .toast {
       position: fixed;
-      bottom: 22px;
-      right: 22px;
+      bottom: 84px;
+      right: 20px;
       z-index: 1500;
       background: var(--brand-dark);
       color: #FFFFFF;
@@ -984,15 +1100,10 @@
       display: block;
     }
 
-    @media (max-width: 1024px) {
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
-      .grid-3 { grid-template-columns: repeat(2, 1fr); }
-      .hero-grid, .booking-grid, .footer-grid { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 768px) {
-      .nav-links {
-        display: none;
+    @media (max-width: 1080px) {
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex;
         position: absolute;
         top: 76px;
         left: 0;
@@ -1003,9 +1114,19 @@
         border-bottom: 1px solid var(--border-light);
         box-shadow: var(--shadow-soft);
       }
-      .nav-links.open { display: flex; }
       .mobile-toggle { display: inline-flex; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .hero-grid, .booking-grid, .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
       .grid-3, .grid-4, .form-row { grid-template-columns: 1fr; }
+      .clinic-showcase-wrap,
+      .clinic-showcase-wrap img,
+      .clinic-showcase-wrap video {
+        height: 290px;
+      }
     }
   </style>
 </head>
@@ -1013,15 +1134,15 @@
 
   <!-- Top Bar -->
   <div class="top-bar" id="topAnnouncementBar">
-    <span class="gold">AMBER COSMETOLOGY</span> — Advanced Clinical Dermatology, Laser Aesthetics &amp; Bridal Skin Studio
+    <span class="gold" id="topBarBrand">AMBER COSMETOLOGY, LUCKNOW</span> — <span id="topBarText">BY APPOINTMENT ONLY • SKIN • HAIR • AESTHETIC MEDICINE</span>
   </div>
 
   <!-- Navigation -->
   <nav class="navbar" id="mainNavbar">
     <div class="container nav-inner">
       <a href="#top" class="brand-logo" id="brandLogoLink">
-        <span class="name" id="brandNameDisplay">AMBER COSMETOLOGY</span>
-        <span class="sub" id="brandTaglineDisplay">SKIN • HAIR • LASER • AESTHETICS</span>
+        <span class="name" id="brandNameDisplay">AMBER</span>
+        <span class="sub" id="brandTaglineDisplay">COSMETOLOGY • SKIN • HAIR • AESTHETICS</span>
       </a>
 
       <ul class="nav-links" id="navLinks">
@@ -1036,7 +1157,7 @@
 
       <div class="nav-actions">
         <button class="btn btn-outline btn-sm" onclick="openPatientPortal('appointments')">
-          My Account (<span id="userApptCount">0</span>)
+          My Account ( <span id="userApptCount">0</span> )
         </button>
         <a href="#book" class="btn btn-primary btn-sm">Book Appointment</a>
         <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Menu">☰</button>
@@ -1044,8 +1165,27 @@
     </div>
   </nav>
 
+  <!-- Official Amber Clinic Identity & Media Section -->
+  <section class="clinic-identity-banner" id="top">
+    <div class="container">
+      <div class="amber-display-title" id="amberLargeTitle">AMBER</div>
+      <div class="amber-city-sub" id="amberCitySubtitle">COSMETOLOGY, LUCKNOW</div>
+      <div class="amber-meta-lines">
+        <div id="amberSpecialtyLine">SKIN &bull; HAIR &bull; AESTHETIC MEDICINE</div>
+        <div id="amberByApptLine">BY APPOINTMENT ONLY</div>
+        <div class="amber-doctor-line" id="amberDoctorLine">DR. NAZNIN HOLIA, MBBS &bull; PG DIP. DERM. (CARDIFF)</div>
+      </div>
+
+      <div class="clinic-showcase-wrap" id="clinicShowcaseWrap">
+        <img id="clinicShowcaseImage" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85" alt="Amber Cosmetology Lucknow Clinic" />
+        <video id="clinicShowcaseVideo" style="display:none;" loop muted playsinline></video>
+        <button type="button" class="media-pause-btn" id="showcasePauseBtn" onclick="toggleShowcaseMedia()" title="Pause / Resume">II</button>
+      </div>
+    </div>
+  </section>
+
   <!-- Hero Section -->
-  <header class="hero" id="top">
+  <header class="hero">
     <div class="container hero-grid">
       <div>
         <div class="eyebrow" id="heroEyebrow">MEDICAL AESTHETICS &amp; CLINICAL COSMETOLOGY</div>
@@ -1061,15 +1201,15 @@
         </div>
         <div class="hero-stats">
           <div class="stat-box">
-            <div class="num" id="statClients">14,500+</div>
+            <div class="num" id="statClients">1200+</div>
             <div class="lbl">Happy Patients</div>
           </div>
           <div class="stat-box">
-            <div class="num" id="statTreatments">28+</div>
+            <div class="num" id="statTreatments">12+</div>
             <div class="lbl">Clinical Protocols</div>
           </div>
           <div class="stat-box">
-            <div class="num" id="statRating">4.9 ★</div>
+            <div class="num" id="statRating">4.9 &#9733;</div>
             <div class="lbl">Patient Rating</div>
           </div>
         </div>
@@ -1080,7 +1220,7 @@
         <div class="hero-floating-card">
           <div>
             <div class="fc-title" id="heroCardTitle">Signature HydraGlow &amp; Laser Studio</div>
-            <div class="fc-sub" id="heroCardSub">Dermatologist-supervised • Zero-downtime protocols</div>
+            <div class="fc-sub" id="heroCardSub">Dermatologist-supervised &bull; Zero-downtime protocols</div>
           </div>
           <a href="#book" class="btn btn-gold btn-sm">Reserve</a>
         </div>
@@ -1196,13 +1336,13 @@
 
       <div class="booking-grid">
         <div class="info-box">
-          <h3>Amber Cosmetology Clinic</h3>
+          <h3 id="bookingBoxTitle">Amber Cosmetology, Lucknow</h3>
           <p style="color:#D6D3D1; font-size:14px;">
-            Precision aesthetic medicine delivered in a calm, hygienic, luxury environment.
+            By Appointment Only &bull; Skin, Hair &amp; Aesthetic Medicine led by Dr. Naznin Holia.
           </p>
           <div class="info-row">
             <strong>Clinic Address:</strong><br />
-            <span id="clinicAddressText">Gomti Nagar Luxury Plaza, 2nd Floor, Lucknow, UP</span>
+            <span id="clinicAddressText">Gomti Nagar, Lucknow, Uttar Pradesh</span>
           </div>
           <div class="info-row">
             <strong>Phone &amp; WhatsApp:</strong><br />
@@ -1214,11 +1354,11 @@
           </div>
           <div class="info-row">
             <strong>Clinic Hours:</strong><br />
-            <span id="clinicHoursText">Tue – Sun: 10:30 AM – 8:00 PM (Mon by Appointment)</span>
+            <span id="clinicHoursText">By Appointment Only &bull; Tue – Sun: 10:30 AM – 8:00 PM</span>
           </div>
           <div style="margin-top:22px;">
             <button class="btn btn-gold btn-sm" onclick="openPatientPortal('appointments')">
-              Open My Patient Portal →
+              Open My Patient Portal &rarr;
             </button>
           </div>
         </div>
@@ -1282,9 +1422,9 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4 id="footerBrandName">AMBER COSMETOLOGY</h4>
+          <h4 id="footerBrandName">AMBER COSMETOLOGY, LUCKNOW</h4>
           <p style="color:#A8A29E; font-size:13px; max-width:300px;">
-            Clinical dermatology, laser aesthetics, hair restoration, and bridal skin programs crafted with care.
+            Skin &bull; Hair &bull; Aesthetic Medicine &bull; By Appointment Only. Dr. Naznin Holia, MBBS &bull; PG Dip. Derm. (Cardiff).
           </p>
         </div>
         <div>
@@ -1316,11 +1456,18 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© <span id="yearSpan">2026</span> Amber Cosmetology. All rights reserved.</span>
-        <span>Connected to Firebase Realtime Database (altroz-351a0)</span>
+        <span>&copy; <span id="yearSpan">2026</span> Amber Cosmetology, Lucknow. All rights reserved.</span>
+        <span>Live Firebase Realtime Database (altroz-351a0)</span>
       </div>
     </div>
   </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="floating-wa-btn" id="floatingWhatsAppLink" href="https://wa.me/919876543210?text=Hello%20Amber%20Cosmetology%20Lucknow%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp Clinic">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.88-9.88 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
 
   <!-- Patient Portal Drawer -->
   <div class="drawer-backdrop" id="patientPortalBackdrop" onclick="handleBackdropClick(event, 'patientPortalBackdrop')">
@@ -1330,7 +1477,7 @@
           <div class="eyebrow" style="margin-bottom:2px;">PATIENT PORTAL</div>
           <h3 style="font-size:26px;" id="portalPatientTitle">My Account</h3>
         </div>
-        <button class="btn btn-outline btn-sm" onclick="closePatientPortal()">✕ Close</button>
+        <button class="btn btn-outline btn-sm" onclick="closePatientPortal()">&times; Close</button>
       </div>
 
       <div class="portal-tabs">
@@ -1350,7 +1497,7 @@
     <div class="modal-box">
       <div class="modal-top">
         <strong id="videoModalTitle">Clinic Reel</strong>
-        <button class="btn btn-outline btn-sm" style="color:#fff; border-color:rgba(255,255,255,0.25);" onclick="closeVideoModal()">✕ Close</button>
+        <button class="btn btn-outline btn-sm" style="color:#fff; border-color:rgba(255,255,255,0.25);" onclick="closeVideoModal()">&times; Close</button>
       </div>
       <div class="modal-media" id="videoModalMedia"></div>
       <div style="padding:14px 20px; font-size:13px; color:#D6D3D1;" id="videoModalCaption"></div>
@@ -1381,13 +1528,19 @@
 
     const DEFAULT_CMS_DATA = {
       theme: {
-        bgPrimary: '#FAF7F2',
-        bgSecondary: '#F2ECE2',
+        bgPrimary: '#F7F4EC',
+        bgSecondary: '#EFEAE0',
         accentGold: '#B68D40',
         brandDark: '#141210',
-        announcement: 'AMBER COSMETOLOGY — Advanced Clinical Dermatology, Laser Aesthetics & Bridal Skin Studio',
-        brandName: 'AMBER COSMETOLOGY',
-        tagline: 'SKIN • HAIR • LASER • AESTHETICS',
+        announcement: 'BY APPOINTMENT ONLY • SKIN • HAIR • AESTHETIC MEDICINE',
+        brandName: 'AMBER',
+        citySubtitle: 'COSMETOLOGY, LUCKNOW',
+        specialtyLine: 'SKIN • HAIR • AESTHETIC MEDICINE',
+        byApptLine: 'BY APPOINTMENT ONLY',
+        doctorLine: 'DR. NAZNIN HOLIA, MBBS • PG DIP. DERM. (CARDIFF)',
+        showcaseImage: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85',
+        showcaseVideo: '',
+        tagline: 'COSMETOLOGY • SKIN • HAIR • AESTHETICS',
         heroEyebrow: 'MEDICAL AESTHETICS & CLINICAL COSMETOLOGY',
         heroHeadline: 'Radiant Skin & Confident Hair, <em>Crafted by Science.</em>',
         heroSubheadline: 'Personalized dermatology, US-FDA approved laser technologies, regenerative hair restoration, and bespoke bridal skin protocols tailored to your unique anatomy.',
@@ -1395,15 +1548,15 @@
         heroCardTitle: 'Signature HydraGlow & Laser Studio',
         heroCardSub: 'Dermatologist-supervised • Zero-downtime protocols',
         stats: {
-          clients: '14,500+',
-          treatments: '28+',
+          clients: '1200+',
+          treatments: '12+',
           rating: '4.9 ★'
         },
         clinic: {
-          address: 'Gomti Nagar Luxury Plaza, 2nd Floor, Lucknow, UP',
+          address: 'Gomti Nagar, Lucknow, Uttar Pradesh',
           phone: '+91 98765 43210',
           email: 'care@ambercosmetology.com',
-          hours: 'Tue – Sun: 10:30 AM – 8:00 PM (Mon by Appointment)'
+          hours: 'By Appointment Only • Tue – Sun: 10:30 AM – 8:00 PM'
         }
       },
       treatments: [
@@ -1578,11 +1731,11 @@
       doctors: [
         {
           id: 'doc-1',
-          name: 'Dr. Meera Kapoor, MD (Dermatology)',
-          role: 'Founder & Lead Cosmetic Dermatologist',
-          exp: '12+ Years Experience',
+          name: 'Dr. Naznin Holia, MBBS • PG Dip. Derm. (Cardiff)',
+          role: 'Founder & Clinical Aesthetic Physician',
+          exp: 'Skin • Hair • Aesthetic Medicine',
           photo: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80',
-          bio: 'Specializes in pigmentary disorders, laser aesthetics, anti-aging rejuvenation, and personalized bridal dermatology.'
+          bio: 'Leading clinical dermatology, aesthetic medicine, pigment correction, and personalized skin/hair protocols in Lucknow.'
         },
         {
           id: 'doc-2',
@@ -1705,6 +1858,7 @@
     let activeCategory = 'All';
     let currentPatientTab = 'appointments';
     let liveDB = normalizeFirebaseData(DEFAULT_CMS_DATA);
+    let isShowcasePaused = false;
 
     function formatINR(amount) {
       const num = Number(amount) || 0;
@@ -1723,6 +1877,24 @@
       document.getElementById('navLinks').classList.toggle('open');
     }
 
+    function toggleShowcaseMedia() {
+      const vid = document.getElementById('clinicShowcaseVideo');
+      const btn = document.getElementById('showcasePauseBtn');
+      isShowcasePaused = !isShowcasePaused;
+      if (vid && vid.style.display !== 'none') {
+        if (isShowcasePaused) {
+          vid.pause();
+          btn.textContent = '▶';
+        } else {
+          vid.play().catch(() => {});
+          btn.textContent = 'II';
+        }
+      } else {
+        btn.textContent = isShowcasePaused ? '▶' : 'II';
+        showToast(isShowcasePaused ? 'Clinic showcase paused' : 'Clinic showcase resumed');
+      }
+    }
+
     function applyThemeAndBranding(db) {
       const t = db.theme;
       const root = document.documentElement.style;
@@ -1731,11 +1903,38 @@
       if (t.accentGold) root.setProperty('--accent-gold', t.accentGold);
       if (t.brandDark) root.setProperty('--brand-dark', t.brandDark);
 
-      document.getElementById('topAnnouncementBar').innerHTML =
-        `<span class="gold">${escapeHtml(t.brandName || 'AMBER COSMETOLOGY')}</span> — ${escapeHtml(t.announcement || '')}`;
-      document.getElementById('brandNameDisplay').textContent = t.brandName || 'AMBER COSMETOLOGY';
-      document.getElementById('brandTaglineDisplay').textContent = t.tagline || 'SKIN • HAIR • LASER • AESTHETICS';
-      document.getElementById('footerBrandName').textContent = t.brandName || 'AMBER COSMETOLOGY';
+      const brandTitle = t.brandName || 'AMBER';
+      const citySub = t.citySubtitle || 'COSMETOLOGY, LUCKNOW';
+
+      document.getElementById('topBarBrand').textContent = `${brandTitle} ${citySub}`;
+      document.getElementById('topBarText').textContent = t.announcement || 'BY APPOINTMENT ONLY';
+
+      document.getElementById('brandNameDisplay').textContent = brandTitle;
+      document.getElementById('brandTaglineDisplay').textContent = t.tagline || 'COSMETOLOGY • SKIN • HAIR • AESTHETICS';
+
+      document.getElementById('amberLargeTitle').textContent = brandTitle;
+      document.getElementById('amberCitySubtitle').textContent = citySub;
+      document.getElementById('amberSpecialtyLine').textContent = t.specialtyLine || 'SKIN • HAIR • AESTHETIC MEDICINE';
+      document.getElementById('amberByApptLine').textContent = t.byApptLine || 'BY APPOINTMENT ONLY';
+      document.getElementById('amberDoctorLine').textContent = t.doctorLine || 'DR. NAZNIN HOLIA, MBBS • PG DIP. DERM. (CARDIFF)';
+
+      const imgEl = document.getElementById('clinicShowcaseImage');
+      const vidEl = document.getElementById('clinicShowcaseVideo');
+      if (t.showcaseVideo && t.showcaseVideo.trim()) {
+        imgEl.style.display = 'none';
+        vidEl.style.display = 'block';
+        if (vidEl.src !== t.showcaseVideo.trim()) {
+          vidEl.src = t.showcaseVideo.trim();
+        }
+        if (!isShowcasePaused) vidEl.play().catch(() => {});
+      } else {
+        vidEl.style.display = 'none';
+        imgEl.style.display = 'block';
+        if (t.showcaseImage) imgEl.src = t.showcaseImage;
+      }
+
+      document.getElementById('bookingBoxTitle').textContent = `${brandTitle} ${citySub}`;
+      document.getElementById('footerBrandName').textContent = `${brandTitle} ${citySub}`;
 
       document.getElementById('heroEyebrow').textContent = t.heroEyebrow || '';
       document.getElementById('heroHeadline').innerHTML = t.heroHeadline || '';
@@ -1755,6 +1954,11 @@
       document.getElementById('footerPhone').textContent = t.clinic.phone;
       document.getElementById('footerEmail').textContent = t.clinic.email;
       document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+      const digitsOnly = String(t.clinic.phone || '919876543210').replace(/\D/g, '');
+      const waNumber = digitsOnly.length === 10 ? ('91' + digitsOnly) : (digitsOnly || '919876543210');
+      document.getElementById('floatingWhatsAppLink').href =
+        `https://wa.me/${waNumber}?text=${encodeURIComponent('Hello ' + brandTitle + ' ' + citySub + ', I would like to book an appointment.')}`;
     }
 
     function escapeHtml(str) {
@@ -1839,7 +2043,7 @@
         <div class="reel-card">
           <div class="reel-poster" onclick="openReelModal('${escapeHtml(r.id)}')">
             <img src="${escapeHtml(r.thumbnail)}" alt="${escapeHtml(r.title)}" />
-            <div class="play-circle">▶</div>
+            <div class="play-circle">&#9654;</div>
           </div>
           <div class="reel-info">
             <h3>${escapeHtml(r.title)}</h3>
@@ -1949,8 +2153,8 @@
 
       grid.innerHTML = list.map(t => `
         <div class="quote-card">
-          <div class="stars">${'★'.repeat(Number(t.rating) || 5)}</div>
-          <p class="quote-text">“${escapeHtml(t.quote)}”</p>
+          <div class="stars">${'&#9733;'.repeat(Number(t.rating) || 5)}</div>
+          <p class="quote-text">&ldquo;${escapeHtml(t.quote)}&rdquo;</p>
           <div style="font-weight:700; font-size:14px;">${escapeHtml(t.name)}</div>
           <div style="font-size:12px; color:var(--text-muted);">${escapeHtml(t.treatment)}</div>
         </div>
@@ -2082,11 +2286,11 @@
       box.innerHTML = appts.map(a => `
         <div class="appt-item">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
-            <strong>${escapeHtml(a.id)} • ${escapeHtml(a.serviceName)}</strong>
+            <strong>${escapeHtml(a.id)} &bull; ${escapeHtml(a.serviceName)}</strong>
             <span class="status-pill status-${escapeHtml(a.status)}">${escapeHtml(a.status)}</span>
           </div>
           <div style="font-size:13px; color:var(--text-secondary); margin-bottom:10px;">
-            Date: <strong>${escapeHtml(a.date)}</strong> at <strong>${escapeHtml(a.slot)}</strong> • Fee: <strong>${formatINR(a.price)}</strong><br/>
+            Date: <strong>${escapeHtml(a.date)}</strong> at <strong>${escapeHtml(a.slot)}</strong> &bull; Fee: <strong>${formatINR(a.price)}</strong><br/>
             Patient: ${escapeHtml(a.patientName)} (${escapeHtml(a.patientPhone)})
           </div>
           ${a.status !== 'Cancelled' && a.status !== 'Completed' ? `
